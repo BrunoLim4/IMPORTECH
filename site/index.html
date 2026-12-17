@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#030817">
+    <meta
+        name="description"
+        content="Importech Tech — assistência técnica, smartphones e acessórios. Tecnologia com qualidade, cuidado e confiança."
+    >
+
+    <title>Importech Tech | Tecnologia, cuidado e conexão</title>
+
+    <link rel="icon" type="image/webp" href="/manus-storage/public/async-images/KhvqK2LJHtudlsaKUiwRMZ/image-1.webp">
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Ícones -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    >
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Textura de ruído -->
+    <div class="noise"></div>
+
+    <!-- Glow que segue o mouse -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Barra de progresso da página -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+        <div class="container nav">
+
+            <a class="logo" href="#inicio" aria-label="Importech Tech">
+                <img src="/assets/images/d52e157b-6e6b-4d0d-932f-6b49880cb538.webp" alt="Importech Tech">
+            </a>
+
+            <nav class="menu" aria-label="Navegação principal">
+                <a class="active" href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <a
+                class="btn btn-header magnetic"
+                href="https://wa.me/5577988279796"
+                target="_blank"
+                rel="noopener"
+            >
+                <i class="fa-brands fa-whatsapp"></i>
+                Fale conosco
+            </a>
+
+            <button
+                class="mobile-menu"
+                id="mobileMenu"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="mobileNav"
+            >
+                <span></span><span></span>
+            </button>
+        </div>
+
+        <nav class="mobile-nav" id="mobileNav" aria-label="Navegação mobile">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+
+    <!-- ================= CONTEÚDO PRINCIPAL ================= -->
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="inicio">
+
+            <!-- Camadas decorativas -->
+            <div class="aurora aurora-1"></div>
+            <div class="aurora aurora-2"></div>
+            <div class="aurora aurora-3"></div>
+            <div class="hero-grid-bg" data-parallax="0.15"></div>
+            <div class="light-beam beam-1"></div>
+            <div class="light-beam beam-2"></div>
+            <div class="particles" id="particles"></div>
+
+            <div class="container hero-layout">
+
+                <!-- Texto principal -->
+                <div class="hero-copy">
+
+                    <div class="eyebrow reveal">
+                        <span class="pulse"></span>
+                        TECNOLOGIA • QUALIDADE • CONFIANÇA
+                    </div>
+
+                    <h1 class="reveal delay-1">
+                        Seu celular merece<br>
+                        <span class="gradient-text">
+                            o melhor cuidado.
+                        </span>
+                    </h1>
+
+                    <p class="reveal delay-2">
+                        Assistência técnica especializada, acessórios
+                        e soluções em tecnologia para manter você
+                        sempre conectado.
+                    </p>
+
+                    <div class="hero-actions reveal delay-3">
+
+                        <a
+                            class="btn btn-primary magnetic shine"
+                            href="https://wa.me/5577988279796?text=Ol%C3%A1%2C%20quero%20solicitar%20atendimento%20na%20Importech%20Tech."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            <i class="fa-brands fa-whatsapp"></i>
+                            Solicitar atendimento
+                            <i class="fa-solid fa-arrow-right arrow-move"></i>
+                        </a>
+
+                        <a class="btn btn-outline" href="#servicos">
+                            Conheça nossos serviços
+                            <i class="fa-solid fa-arrow-down bounce"></i>
+                        </a>
+
+                    </div>
+
+                    <div class="hero-benefits reveal delay-4">
+
+                        <div class="benefit">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                            <span>Assistência<br>técnica</span>
+                        </div>
+
+                        <div class="benefit">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Cuidado e<br>confiança</span>
+                        </div>
+
+                        <div class="benefit">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                            <span>Tecnologia e<br>acessórios</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Produto em destaque -->
+                <div class="hero-product reveal delay-2" data-tilt>
+
+                    <div class="product-halo"></div>
+                    <div class="orbit-ring ring-a"><span class="orbit-dot"></span></div>
+                    <div class="orbit-ring ring-b"></div>
+                    <div class="orbit-ring ring-c"></div>
+
+                    <div class="real-product-wrap">
+                        <div class="product-beam"></div>
+                        <img
+                            class="real-product"
+                            src="/assets/images/0902c209-8180-4dde-9699-efaf041af4f6.webp"
+                            alt="Smartphone premium visto de frente e de trás"
+                        >
+                    </div>
+
+                    <div class="product-title">
+                        <small>Conheça a tecnologia</small>
+                        <strong>iPhone <em>17</em></strong>
+                        <span>Inovação em cada detalhe.</span>
+                    </div>
+
+                    <div class="product-platform"></div>
+
+                    <div class="floating-glass glass-1">
+                        <i class="fa-solid fa-bolt"></i>
+                        <div>
+                            <b>Seu dispositivo em boas mãos</b>
+                            <small>Cuidado especializado</small>
+                        </div>
+                        <span class="live-dot"></span>
+                    </div>
+
+                    <div class="floating-glass glass-2">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <b>Qualidade garantida</b>
+                            <small>Tecnologia com confiança</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom-line"></div>
+
+            <a class="scroll-hint" href="#servicos">
+                <span>ROLE PARA DESCOBRIR</span>
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </section>
+
+
+        <!-- ================= TICKER ================= -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span class="ticker-group">
+                    IMPORTECH TECH <b>✦</b> ASSISTÊNCIA TÉCNICA <b>✦</b> SMARTPHONES <b>✦</b>
+                    ACESSÓRIOS <b>✦</b> TECNOLOGIA COM CONFIANÇA <b>✦</b>
+                </span>
+                <span class="ticker-group">
+                    IMPORTECH TECH <b>✦</b> ASSISTÊNCIA TÉCNICA <b>✦</b> SMARTPHONES <b>✦</b>
+                    ACESSÓRIOS <b>✦</b> TECNOLOGIA COM CONFIANÇA <b>✦</b>
+                </span>
+            </div>
+        </div>
+
+
+        <!-- ================= SERVIÇOS ================= -->
+        <section class="section services" id="servicos">
+
+            <div class="section-orb orb-left"></div>
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-tag">NOSSAS SOLUÇÕES</span>
+                    <h2>
+                        Tecnologia para você.<br>
+                        <span class="gradient-text">Soluções para seu celular.</span>
+                    </h2>
+                    <p>
+                        Da manutenção aos acessórios, encontre
+                        tudo o que precisa em um só lugar.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <!-- Assistência técnica -->
+                    <article class="service-card spotlight tilt reveal">
+                        <div class="card-top">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
+                            </div>
+                            <span class="card-number">01 / REPAIR</span>
+                        </div>
+                        <h3>Assistência Técnica</h3>
+                        <p>
+                            Seu celular apresentou algum problema?
+                            Conte com soluções em manutenção e
+                            reparos para seu dispositivo.
+                        </p>
+                        <a
+                            href="https://wa.me/5577988279796?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            Solicitar avaliação
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="card-shine"></div>
+                    </article>
+
+                    <!-- Acessórios -->
+                    <article class="service-card spotlight tilt reveal delay-1">
+                        <div class="card-top">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-headphones"></i>
+                            </div>
+                            <span class="card-number">02 / ACCESSORIES</span>
+                        </div>
+                        <h3>Acessórios</h3>
+                        <p>
+                            Proteção, praticidade e estilo.
+                            Acessórios para complementar sua
+                            experiência com tecnologia.
+                        </p>
+                        <a
+                            href="https://wa.me/5577988279796?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20os%20acess%C3%B3rios%20dispon%C3%ADveis."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            Consultar acessórios
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="card-shine"></div>
+                    </article>
+
+                    <!-- Smartphones -->
+                    <article class="service-card spotlight tilt reveal delay-2">
+                        <div class="card-top">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                            </div>
+                            <span class="card-number">03 / SMARTPHONES</span>
+                        </div>
+                        <h3>Celulares</h3>
+                        <p>
+                            Consulte smartphones disponíveis
+                            para acompanhar sua rotina,
+                            conectividade e produtividade.
+                        </p>
+                        <a
+                            href="https://wa.me/5577988279796?text=Ol%C3%A1%2C%20gostaria%20de%20consultar%20os%20celulares%20dispon%C3%ADveis."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            Consultar disponibilidade
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="card-shine"></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= SOBRE ================= -->
+        <section class="about section" id="sobre">
+
+            <div class="container about-grid">
+
+                <div class="about-visual reveal">
+                    <div class="about-glow"></div>
+                    <div class="about-frame">
+                        <div class="about-image-box">
+                            <img
+                                src="/assets/images/d52e157b-6e6b-4d0d-932f-6b49880cb538.webp"
+                                alt="Logo Importech Tech"
+                            >
+                            <div class="image-scan"></div>
+                        </div>
+                    </div>
+                    <div class="about-decoration d1"></div>
+                    <div class="about-decoration d2"></div>
+
+                    <div class="about-chip">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Tecnologia &amp; confiança
+                    </div>
+                </div>
+
+                <div class="about-content reveal delay-1">
+                    <span class="section-tag">QUEM SOMOS</span>
+                    <h2>
+                        Mais que tecnologia.<br>
+                        <span class="gradient-text">Uma conexão de confiança.</span>
+                    </h2>
+                    <p>
+                        A Importech Tech é especializada em
+                        assistência técnica e acessórios,
+                        conectando você às soluções que precisa
+                        para seu smartphone.
+                    </p>
+                    <p>
+                        Nosso objetivo é oferecer praticidade,
+                        cuidado com seus dispositivos e uma
+                        experiência de atendimento que
+                        valoriza cada cliente.
+                    </p>
+
+                    <div class="about-list">
+                        <div><i class="fa-solid fa-check"></i> Soluções em tecnologia</div>
+                        <div><i class="fa-solid fa-check"></i> Atendimento especializado</div>
+                        <div><i class="fa-solid fa-check"></i> Praticidade e confiança</div>
+                    </div>
+
+                    <a
+                        href="https://wa.me/5577988279796"
+                        target="_blank"
+                        rel="noopener"
+                        class="btn btn-primary magnetic shine"
+                    >
+                        Conheça nosso atendimento
+                        <i class="fa-solid fa-arrow-right arrow-move"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= CONTATO ================= -->
+        <section class="contact section" id="contato">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <div class="contact-grid-bg"></div>
+
+                    <div class="contact-content">
+                        <span class="section-tag light">ESTAMOS AQUI PARA VOCÊ</span>
+                        <h2>
+                            Precisa de ajuda<br>
+                            <span>com seu celular?</span>
+                        </h2>
+                        <p>
+                            Fale com a Importech Tech.
+                            Tire suas dúvidas, consulte serviços
+                            e encontre a solução ideal.
+                        </p>
+                        <a
+                            href="https://wa.me/5577988279796"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn btn-white magnetic"
+                        >
+                            <i class="fa-brands fa-whatsapp"></i>
+                            Chamar no WhatsApp
+                            <i class="fa-solid fa-arrow-right arrow-move"></i>
+                        </a>
+                    </div>
+
+                    <div class="contact-decoration">
+                        <div class="contact-rings"></div>
+                        <div class="contact-rings slow"></div>
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <span class="contact-spark spark1">✦</span>
+                        <span class="contact-spark spark2">✧</span>
+                        <span class="contact-spark spark3">✦</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-glow"></div>
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="#inicio">
+                    <img src="/assets/images/d52e157b-6e6b-4d0d-932f-6b49880cb538.webp" alt="Importech Tech">
+                </a>
+                <p>
+                    Assistência técnica e acessórios.<br>
+                    Tecnologia com qualidade e confiança.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Fale conosco</h4>
+                <a href="https://wa.me/5577988279796" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://www.instagram.com/importech_ba/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+
+            <div class="footer-news">
+                <span class="section-tag">CONECTE-SE</span>
+                <p>Novidades, tecnologia e atendimento direto.</p>
+                <a
+                    href="https://www.instagram.com/importech_ba/"
+                    target="_blank"
+                    rel="noopener"
+                    class="social-pill"
+                >
+                    <i class="fa-brands fa-instagram"></i>
+                    Seguir no Instagram
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p>© 2026 Importech Tech. Todos os direitos reservados.</p>
+                <span>Tecnologia, cuidado e conexão.</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ================= BOTÃO FLUTUANTE WHATSAPP ================= -->
+    <a
+        href="https://wa.me/5577988279796"
+        target="_blank"
+        rel="noopener"
+        class="whatsapp-float"
+        aria-label="Falar no WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-pulse"></span>
+        <span class="whatsapp-tooltip">Fale conosco</span>
+    </a>
+
+
+    <!-- ================= VOLTAR AO TOPO ================= -->
+    <button class="back-top" id="backTop" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
